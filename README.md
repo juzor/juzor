@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+This is my playground of never-ending growing number of projects, ideas and curious explorations.
+
 <!--
 **juzor/juzor** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
